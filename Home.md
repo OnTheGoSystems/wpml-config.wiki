@@ -1,1 +1,1 @@
-Welcome to the wpml-config wiki!
+# [Remote notices](https://github.com/OnTheGoSystems/wpml-config/wiki/Remote-notices)
