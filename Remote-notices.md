@@ -25,8 +25,8 @@
 - `success` (green)
 
 ## Notice `dismissible` (optional)
-- `0` (default - not dismissible)
-- `1` (dismissible)
+- `1` (default - dismissible)
+- `0` (not dismissible)
 
 ## Conditions `relation` (optional)
 - `AND` (default)
